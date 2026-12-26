@@ -1,5 +1,5 @@
 import os
-from PIL import Image, ImageEnhance, ImageFilter
+from PIL import Image, ImageEnhance
 
 path = "./images"
 path_out = "./edited-images"
