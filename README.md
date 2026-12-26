@@ -40,11 +40,3 @@ The following examples demonstrate the original images alongside their enhanced 
 
 - Python
 - Pillow (PIL)
-
-## What I Learned
-
-- Working with images using Pillow.
-- Using `ImageEnhance` to modify image properties.
-- Working with file paths using `os.path`.
-- Processing multiple files using loops.
-- Separating filenames from file extensions using `os.path.splitext()`.
